@@ -26,4 +26,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/docker-website-demo:latest
+          tags: sathana22/docker-website-demo:latest
